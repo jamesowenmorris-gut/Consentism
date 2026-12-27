@@ -59,4 +59,4 @@ Open an issue naming the section or script concerned.
 
 ## Licence
 
-Not yet set. See the note from the repository owner before reuse.
+Released under the [MIT License](LICENSE). Reuse, adaptation and redistribution are permitted, provided the copyright notice is kept. This applies to the code and, as the repository stands, to the essay text as well.
