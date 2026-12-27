@@ -1,0 +1,7 @@
+# Tier 1 (reproducibility/sims/s*.py) needs only the Python standard library.
+# Tier 2 (reproducibility/integrated_model/ and extension_HH.py) needs:
+numpy
+scipy
+networkx
+pandas
+matplotlib
