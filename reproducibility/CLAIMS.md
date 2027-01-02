@@ -36,14 +36,14 @@ classifies how much weight it can bear.
 | Full autarky is more fragile than diversification under climate stress | `s03_provisioning_04` | **R** |
 | Heavy import dependence is catastrophic under geopolitical fracture | `s03_provisioning_05` | **R** |
 | Localism has an interior optimum; ~70% is minimax-robust | `s03_provisioning_05` | **D** |
-| Mutual aid reduces broken guarantees ~3× under severe stress | `s03_provisioning_04` | **D** |
-| 12-month buffers suffice; 6 fail under stress | `s03_provisioning_04` | **P** |
+| Mutual aid reduces broken guarantees ~3× under severe stress at 70–100% local supply (~1.3× at 50%) | `s03_provisioning_04` | **D** |
+| 12-month buffers hold in standard scenarios; severe climate still gives 0.2–1.5 breaks/region/century (6 months: 1.5–3.9) | `s03_provisioning_04` | **P** |
 
 ## Section IV — Governance
 
 | Claim | Script | Class |
 |---|---|---|
-| Without threshold learning, eccentric projects fail ~4× more often | `s04_governance_01` | **R** |
+| Without threshold learning, eccentric projects fail ~3× more often (26% vs 9%) | `s04_governance_01` | **R** |
 | Naive learning is a one-way ratchet | `s04_governance_02` | **R** |
 | No within-loop rule fixes the ratchet; re-ratification is required | `s04_governance_02` | **D** |
 | Mitigation framing roughly doubles approval | `s04_governance_02` | **P** |
@@ -66,9 +66,9 @@ classifies how much weight it can bear.
 |---|---|---|
 | "Restrain while dangerous" produces ~2,000/100k confined | `s07_justice_01` | **P** |
 | Punitive fixed sentences confine *fewer* people than that rule | `s07_justice_01` | **R** |
-| Support obligation collapses restraint to 35–160/100k | `s07_justice_02` | **P** |
+| Support obligation collapses restraint to ~30–200/100k, but victimisation rises (~80 to ~95–140/100k/yr) | `s07_justice_02` | **P** |
 | Prevention stack cuts confinement and victimisation together | `s07_justice_03` | **D** |
-| Material security is the largest single lever on violence | `s07_justice_03` | **D** |
+| Material security gives the largest single fall in victimisation among prevention measures (~40%) | `s07_justice_03` | **D** |
 | Irreducible floor swings outcomes from 3 to 1,400 per 100k | `s07_justice_03` | **R** |
 | Prohibition-related violence largely disappears in a moneyless economy | `s07_justice_04` | **D** |
 | Intoxication-driven violence persists | `s07_justice_04` | **R** |
@@ -135,7 +135,7 @@ classifies how much weight it can bear.
 | Single stressors survivable; two together collapse the system | `s12_economy_03` | **R** |
 | Buffers and allowance-absorption hold only jointly | `s12_economy_03` | **D** |
 | Dividend parity in 2–3 generations at modest rates | `s12_economy_01` | **P** |
-| AI acceleration collapses that to within one lifetime | `s12_economy_01` | **P** |
+| Doubled restoration and efficiency rates give parity in ~40 years (AI research itself not modelled) | `s12_economy_01` | **P** |
 
 ## Sections XIII–XVIII
 

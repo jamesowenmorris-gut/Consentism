@@ -74,6 +74,7 @@ def outbreak(architecture, R0=6.0, days=240, seed=1,
         if b > 0:
             breaches += b
             new_exposed += b*2.5
+        new_exposed = min(S, new_exposed)   # cannot infect more than remain susceptible
 
         S -= new_exposed
         E += new_exposed - new_infectious
@@ -116,7 +117,7 @@ def custom(delay=2.5, pres=0.55, trans=0.14, breach=0.004, cap=350, surge=1.3, s
         ne=max(0,rng.gauss(beta*I*S/POP, max(0.5,0.1*beta*I*S/POP))) + Q*trans*0.05
         ni=E/4.0; el=I/max(0.5,delay); ci=min(el*pres, max(0,beds-Q))
         if Q>0.8*beds: beds=cap*surge
-        b=Q*breach; ne+=b*2.5
+        b=Q*breach; ne=min(S, ne+b*2.5)
         S-=ne; E+=ne-ni; I+=ni-ci-I/7.0; Q+=ci-Q/7.0; R+=I/7.0+Q/7.0
         S=max(0,S);I=max(0,I);E=max(0,E);Q=max(0,Q); tot+=ne
         if I+E+Q<1: break

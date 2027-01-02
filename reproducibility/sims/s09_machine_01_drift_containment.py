@@ -76,9 +76,10 @@ for label, kw in [
     r = correlation_attack(**kw)
     print(f"{label:<52}{r:>24.2%}")
 print("""
-  Content separation alone leaves timing as an identifier. Mixing (batching)
-  and cover traffic are not optional extras -- they are what makes the
-  separation real.""")
+  NOTE: this test is uninformative. It counts a link only when exactly one
+  candidate exists, which almost never happens at this traffic density, so it
+  reads zero with or without protection. It says nothing about mixing.
+  Use s09_machine_02_compartment_correlation.py for that question.""")
 
 # ----------------------------------------------------------------- TEST B
 def drift_run(audit_interval=12, audit_power=0.35, gate_coverage=0.6,

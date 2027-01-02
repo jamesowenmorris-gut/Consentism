@@ -51,7 +51,7 @@ print(f"  after removing the above:           {remaining:.0f} h/capita/yr")
 print(f"  further automation (35% of residue): {remaining*0.65:.0f} h/capita/yr")
 print(f"  the model's independent estimate:    429 h/capita/yr")
 print("""
-  Two methods, arrived at separately, land within a few percent of each other.
+  Two methods, arrived at separately, differ by about a quarter (317 vs 429).
   That is weak corroboration rather than proof, but the figure is not obviously
   wrong, and the largest single reduction comes not from automation but from
   ceasing to do things that only a money economy required.""")

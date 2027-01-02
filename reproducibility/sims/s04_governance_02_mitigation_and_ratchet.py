@@ -229,4 +229,8 @@ def report_v2(s):
     print(f"Threshold: {INIT_THRESHOLD} -> {s['final_threshold']:.2f} (drift {drift:+.2f})")
 
 if __name__ == "__main__":
-    pass
+    for label, kw in [("v2 baseline (asymmetric learning)", {}),
+                      ("v2 mitigation framing", {"mitigation": True}),
+                      ("v2 symmetric learning", {"symmetric": True})]:
+        random.seed(1)
+        report_v2(run_v2(label=label, **kw))
