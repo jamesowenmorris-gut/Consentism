@@ -33,7 +33,7 @@ def campaign(volunteer_share=0.03, activation_delay_days=3, drone_core=0.2,
         for d in range(30):
             day += 1
             # activation: the vote completes after the delay
-            if day == activation_delay_days:
+            if day == max(1, activation_delay_days):   # days count from 1, so a zero delay means day 1
                 mobilised = trained
                 drones = drone_core*1000*surge_factor
             # effective defence
