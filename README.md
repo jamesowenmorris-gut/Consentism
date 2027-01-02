@@ -12,9 +12,9 @@ A long-form political-philosophy essay proposing a radically non-coercive, post-
 | [`essay/consentism-short.md`](essay/consentism-short.md) | A roughly 2,800-word version for a general reader |
 | [`reproducibility/`](reproducibility/) | Everything needed to check, rerun or attack the modelling |
 | [`reproducibility/ISSUES_INDEX.md`](reproducibility/ISSUES_INDEX.md) | Every problem the modelling has surfaced, including the unresolved ones |
-| [`reproducibility/integrated_model/TIER2_FINDINGS.md`](reproducibility/integrated_model/TIER2_FINDINGS.md) | Findings from the integrated model and extensions A–II, with what each means for the essay |
+| [`reproducibility/integrated_model/TIER2_FINDINGS.md`](reproducibility/integrated_model/TIER2_FINDINGS.md) | Findings from the integrated model and extensions A–JJ, with what each means for the essay |
 | [`reproducibility/CLAIMS.md`](reproducibility/CLAIMS.md), [`PARAMETERS.md`](reproducibility/PARAMETERS.md) | Quantitative claims traced to scripts, and every invented number labelled (Tier 1 and the original integrated model only; see the caveat below) |
-| [`reproducibility/EXTENSIONS.md`](reproducibility/EXTENSIONS.md) | One-line index of the 35 extensions |
+| [`reproducibility/EXTENSIONS.md`](reproducibility/EXTENSIONS.md) | One-line index of the 36 extensions |
 
 ## Where to start
 

@@ -1,7 +1,7 @@
 # Issues Modelling Has Highlighted in *Consentism*
 
 Compiled from the 46 Tier 1 point-studies and the 35 Tier 2 integrated-model
-extensions (A–II). Organised into three categories that matter differently:
+extensions (A–JJ). Organised into three categories that matter differently:
 genuine vulnerabilities the essay now states openly with no fix found;
 design flaws that existed until testing caught them, now corrected in the
 text; and claims that testing sharpened without exposing anything wrong.

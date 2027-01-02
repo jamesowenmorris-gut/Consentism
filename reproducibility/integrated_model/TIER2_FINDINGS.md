@@ -948,3 +948,18 @@ control. Across severities 0.55-0.70 founder-shifted exceeds both neutral and
 random-shifted, by 2.5x or more, so the direction holds. It still starts from
 a 40-round opinion state: with enough rounds, any committed group produces the
 same shift.
+
+## Extension JJ: how large is a patron's advantage?
+
+Extension I3 used one network, one comparison member and 40 rounds, and its
+rounded printout hid a ratio of about 29x (revoked) and 63x (never revoked).
+Across three networks and 40 comparison members:
+
+| Test | Revoked | Never revoked |
+|---|---|---|
+| 40 rounds | 10-22x | 24-46x |
+| 2,560 rounds | 9-18x | 20-33x |
+| Opposed views, settled (median) | 16-27x | 40-64x |
+
+The advantage fades slowly with a single source and persists when two opposed
+views are run to equilibrium. The size depends heavily on the network.

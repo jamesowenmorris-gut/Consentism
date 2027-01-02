@@ -24,7 +24,7 @@ an attempt to make that as easy as possible.
 | `sims/` | Tier 1: 48 point-study scripts (`s*.py`), one mechanism each, named by essay section; plus `extension_HH.py`, which imports from Tier 1 |
 | `integrated_model/` | Tier 2: the integrated agent-based model (`calibration.py`, `abm_core.py`, `experiments.py`) and extensions |
 | `integrated_model/TIER2_FINDINGS.md` | What the integrated model and its extensions found, including the bugs caught and fixed along the way |
-| `EXTENSIONS.md` | Index of the 35 Tier 2 extensions (A–II), one line each, with how to run them |
+| `EXTENSIONS.md` | Index of the 36 Tier 2 extensions (A–JJ), one line each, with how to run them |
 | `ISSUES_INDEX.md` | Every issue the modelling has surfaced: unresolved vulnerabilities, design flaws and modelling bugs, and claims sharpened or resolved |
 
 ## Two tiers
