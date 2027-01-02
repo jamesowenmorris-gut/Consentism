@@ -22,9 +22,9 @@ an attempt to make that as easy as possible.
 | `CLAIMS.md` | Every quantitative claim in the essay, traced to its script and classified by robustness |
 | `run_all.py` | Reproduces everything in Tier 1 |
 | `sims/` | Tier 1: 48 point-study scripts (`s*.py`), one mechanism each, named by essay section; plus `extension_HH.py`, which imports from Tier 1 |
-| `calibration.py`, `abm_core.py`, `experiments.py` | Tier 2: an integrated agent-based model — see `TIER2_FINDINGS.md` |
-| `TIER2_FINDINGS.md` | What the integrated model and its extensions found, including the bugs caught and fixed along the way |
-| `EXTENSIONS.md` | Index of the 34 Tier 2 extensions (A–HH), one line each, with how to run them |
+| `integrated_model/` | Tier 2: the integrated agent-based model (`calibration.py`, `abm_core.py`, `experiments.py`) and extensions |
+| `integrated_model/TIER2_FINDINGS.md` | What the integrated model and its extensions found, including the bugs caught and fixed along the way |
+| `EXTENSIONS.md` | Index of the 35 Tier 2 extensions (A–II), one line each, with how to run them |
 | `ISSUES_INDEX.md` | Every issue the modelling has surfaced: unresolved vulnerabilities, design flaws and modelling bugs, and claims sharpened or resolved |
 
 ## Two tiers
@@ -181,5 +181,5 @@ which they were found by accident rather than by design suggests others remain.
 
 ## Known gaps in this package
 
-- `CLAIMS.md` and `PARAMETERS.md` were written for Tier 1 and the original integrated model. They do **not** yet trace the claims and invented parameters introduced by extensions N–HH. Each extension's docstring flags its own invented versus anchored parameters, and `TIER2_FINDINGS.md` reports the caveats, but the central ledgers have not been brought up to date.
+- `CLAIMS.md` and `PARAMETERS.md` were written for Tier 1 and the original integrated model. They do **not** yet trace the claims and invented parameters introduced by extensions N–II. Each extension's docstring flags its own invented versus anchored parameters, and `TIER2_FINDINGS.md` reports the caveats, but the central ledgers have not been brought up to date.
 - Several extensions caught bugs in their own first versions (see `TIER2_FINDINGS.md`). The same process that wrote the mechanisms wrote and checked the tests; nothing here has been independently replicated.

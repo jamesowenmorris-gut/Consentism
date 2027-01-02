@@ -1,7 +1,7 @@
 # Issues Modelling Has Highlighted in *Consentism*
 
-Compiled from the 46 Tier 1 point-studies and the 34 Tier 2 integrated-model
-extensions (A–HH). Organised into three categories that matter differently:
+Compiled from the 46 Tier 1 point-studies and the 35 Tier 2 integrated-model
+extensions (A–II). Organised into three categories that matter differently:
 genuine vulnerabilities the essay now states openly with no fix found;
 design flaws that existed until testing caught them, now corrected in the
 text; and claims that testing sharpened without exposing anything wrong.
@@ -23,20 +23,23 @@ them; the essay accepts and names each rather than hiding it.
    network rather than in isolation, the same founding cohort was found to
    capture over a third of all delegated voting weight from under two
    percent of the population, and a population already opinion-shifted by
-   founder capture proved more than three times as susceptible to
-   radicalisation under identical persecution stress.** Three findings
+   founder capture produced an acting minority 3x to many times larger than a
+   neutral one, depending on persecution severity (Extension II).** Three findings
    previously treated as separate risks are one structural position
    expressing itself through every channel available to it. **All three
    channels now have a tested response, none free of cost: sortition
-   -drawn rotation of institutional amplification closes most of the
-   opinion-capture gap outright; the same principle, narrowed to a
+   -drawn rotation of institutional amplification removes the extra
+   influence of a platform but none of the influence of early position
+   (founders still take 87% of a two-sided contest at n=3,000; Extension
+   II); the same principle, narrowed to a
    hub-adjacent pool, substantially strengthens the radicalisation defence
    (Extension T); a community-level diversity cap on delegation nearly
    halves aggregate concentration at a loose setting and approaches the
    one-person-one-vote ideal at a tight one, at the cost of a third to
    three-quarters of delegation attempts failing and defaulting to direct
    voting (Extension U).** *(Extension F; compounding confirmed in
-   Extension Q; fixes tested in Extensions R, T, and U)*
+   Extension Q; fixes tested in Extensions R, T, and U; opinion results re-examined in
+   Extension II)*
 
 2. **Co-optation is only defensible as an absolute rule, not a judgement
    call** — included here because the underlying vulnerability (structural
@@ -164,7 +167,8 @@ them; the essay accepts and names each rather than hiding it.
     hub-aware sortition-rotated engagement closed most of that gap, the
     third consecutive problem the mechanism has solved.** **On the
     falsehood side, deliberate hub-targeting spreads a specific false
-    claim up to six times more effectively than an undirected campaign of
+    claim up to six times faster (Extension II: the ratio fades as the run
+    lengthens unless people anchor on prior doubt) than an undirected campaign of
     the same size — extending Extension E's trust-attack finding to a
     specific claim — and the disagreement obligation dampens without
     closing the gap, exactly as it did for founder capture. Here the

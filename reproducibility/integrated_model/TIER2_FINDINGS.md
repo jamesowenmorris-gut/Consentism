@@ -890,3 +890,61 @@ stretched past eight to ten years. Provisioning to exact parity, however
 carefully staged, is not a safe reading of the essay's current prose, and
 the essay should say so plainly rather than let a founding effort discover
 the margin the hard way.
+
+---
+
+## Extension II: the founder opinion results depend on when the run stops
+
+**What prompted it.** Extensions F and R read opinion after a fixed 40
+rounds, with one committed group and everyone else free to move. No script
+checked whether 40 rounds was near equilibrium.
+
+**It is not.** In that model every free agent ends at the committed group's
+view. At n=1,000 the founder/random ratio falls from 2.07x at 40 rounds to
+1.00x at 640. At n=20,000 it falls from 11.85x at 40 rounds to 1.23x at
+2,560. The published ratios measure speed of spread. In R2, all three
+conditions (no office, founders hold it, rotation) reach 0.9500 by 640
+rounds.
+
+**The underlying finding survives a test with no horizon.** Founders hold
+0.95, 100 random later members hold 0.05, and the equilibrium is solved
+exactly. Founders' share of the outcome (0.50 = no advantage): 0.801 at
+n=1,000, 0.868 at 3,000, 0.895 at 6,000, 0.936 at 20,000.
+
+**Remedies at n=3,000.** No office 0.868; founders hold office 0.940; office
+rotates every 5 rounds 0.868; disagreement obligation 0.840 (strength 0.2)
+and 0.779 (0.5). Rotation removes the office's effect entirely and does not
+touch positional advantage.
+
+**Controls.** Preferential attachment 0.868; newcomers befriend members at
+random 0.649; small world with no arrival order 0.498.
+
+**A bug caught in the first version.** The small-world control first read
+0.118, because node IDs 0-99 form one contiguous block on the ring. Shuffling
+the labels fixed it.
+
+**Limits.** Synthetic networks, invented weights, opinions that only average.
+Not rechecked: Extension Q's radicalisation result, which starts from a
+40-round opinion state, and other fixed-horizon results such as Extension Z.
+
+### What this means for the essay
+
+Section XX and the Ledger should drop the reading of the 12x and 33x figures
+as lasting influence, report the equilibrium shares instead, and stop saying
+rotation closes the opinion gap.
+
+### Two more results checked (II5, II6)
+
+**Extension Z.** The hub/random ratio is 6.40x at 30 rounds, 1.90x at 300 and
+1.00x at 3,000. With the disagreement obligation at 0.5, belief under hub
+seeding is 0.331 at 30 rounds and 0.981 at 300: it delays and does not
+contain. With free agents anchored on their initial doubt the hub advantage
+is lasting (7.55x at a=0.5, 1.50x at a=0.99). Hub-pool counter-messaging
+holds belief near 0.51 out to 3,000 rounds.
+
+**Extension Q2.** The script prints 0.00% neutral and 0.02% founder-shifted,
+which does not support "more than three times". It also had no random-group
+control. Across severities 0.55-0.70 founder-shifted exceeds both neutral and
+random-shifted, by 2.5x or more, so the direction holds. It still starts from
+a 40-round opinion state: with enough rounds, any committed group produces the
+same shift.
